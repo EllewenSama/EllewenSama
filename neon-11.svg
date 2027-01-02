@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
  width="880" height="160" viewBox="0 0 880 160" role="img"
  aria-label="EllewenSama · GitHub katkı takviminde iki ışığın çizdiği yeşil 11">
-<!-- 2025-12-28 / 2027-01-01 -->
+<!-- 2025-12-28 / 2027-01-02 -->
 <style>
 #art{--bg:#0d1117;--halo:#00f96e;--edge:#00ff71;--tube:#04ff77;--band:#60ff9c;--core:#f2fff7;--rim:#26ff8a;--nib:#f7fffb;--wave:#60ffa1;--d0:#171d25;--d1:#0e4429;--d2:#006d32;--d3:#26a641;--d4:#39d353}
 @media (prefers-color-scheme:light){#art{--bg:#ffffff;--halo:#00b857;--edge:#13df6e;--tube:#008948;--band:#00c967;--core:#8dffaf;--rim:#00994f;--nib:#afffbc;--wave:#26f47e;--d0:#f1f3f5;--d1:#92e6a2;--d2:#40c463;--d3:#30a14e;--d4:#216e39}}
@@ -417,6 +417,7 @@ rect[fill="#39d353"]{fill:var(--d4)}
 <rect x="850" y="74" width="12" height="12" rx="2.5" fill="#39d353"/>
 <rect x="850" y="90" width="12" height="12" rx="2.5" fill="#171d25"/>
 <rect x="850" y="106" width="12" height="12" rx="2.5" fill="#171d25"/>
+<rect x="850" y="122" width="12" height="12" rx="2.5" fill="#171d25"/>
 </g>
 <mask id="tiles" mask-type="alpha"><use xlink:href="#grid"/></mask>
 <g id="ink" stroke-dasharray="100 102" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" dur="10s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.232;0.362;0.426;0.574;0.638;0.768;1" keySplines="0 0 1 1;0.27 0.215 0.63 0.938;0.33 0.07 0.65 1;0 0 1 1;0.35 0 0.67 0.93;0.37 0.062 0.73 0.785;0 0 1 1" values="100;100;29.5;0;0;29.5;100;100"/><path d="M408 124 v-88.8 L407.977778 34.5625 L407.911111 34.016667 L407.8 33.5625 L407.644444 33.2 L407.444444 32.929167 L407.2 32.75 L406.911111 32.6625 L406.577778 32.666667 L406.2 32.7625 L405.777778 32.95 L405.311111 33.229167 L404.8 33.6 L378 56" pathLength="100"/><path d="M472 124 v-88.8 L471.977778 34.5625 L471.911111 34.016667 L471.8 33.5625 L471.644444 33.2 L471.444444 32.929167 L471.2 32.75 L470.911111 32.6625 L470.577778 32.666667 L470.2 32.7625 L469.777778 32.95 L469.311111 33.229167 L468.8 33.6 L442 56" pathLength="100"/></g>
